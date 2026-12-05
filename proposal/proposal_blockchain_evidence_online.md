@@ -39,7 +39,7 @@ EOS 钱包
 ## Actions & implementation Plan
 
 
-There is a DApp can save datas permanently (IPFS) on EOS Blockchain.
+There is a DApp can save data permanently (IPFS) on EOS Blockchain.
 
 在EOS区块链上已经有对应的DApp可以永久存储该类数据（IPFS）。
 
