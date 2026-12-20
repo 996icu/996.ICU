@@ -43,7 +43,7 @@ Voices
 ---
 
 ### State Media
-- [The 996 shall disappear](http://www.xinhuanet.com/politics/2019-04/15/c_1124370790.htm)
+- [The 996 shall disappear](https://www.xinhuanet.com/politics/2019-04/15/c_1124370790.htm)
 
 
 ### Capitalists
