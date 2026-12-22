@@ -6,7 +6,7 @@ Un lavoro "996" fa riferimento ad un orario di lavoro non ufficiale (9:00 - 21:0
 Lavorare per un'azienda che incoraggia il lavoro "996" significa lavorare solitamente per 60 ore a settimana.
 
 ## Legge sul lavoro nella Repubblica Popolare Cinese
-[Legge sul lavoro nella Repubblica Popolare Cinese](http://www.china.org.cn/living_in_china/abc/2009-07/15/content_18140508.htm) L'articolo 41 afferma:
+[Legge sul lavoro nella Repubblica Popolare Cinese](https://www.china.org.cn/living_in_china/abc/2009-07/15/content_18140508.htm) L'articolo 41 afferma:
 
 > Il datore di lavoro può prolungare le ore lavorative per necessità di produzione o di impresa dopo aver consultato il sindacato ed i lavoratori. In generale, le ore di lavoro da prolungare, non devono essere più di una al giorno, o non più di due al giorno se questo prolungamento è dovuto a necessità particolari e garantendo la salute fisica e mentale dei lavoratori. Il totale dell'orario di lavoro prolungato non deve superare, in ogni caso, le 36 ore mensili.
 
