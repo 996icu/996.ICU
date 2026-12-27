@@ -100,7 +100,6 @@
  
  - [996.Q](https://github.com/alexddhuang/996.Q) 收集有关 996 的自嘲、笑话、段子。
  
-  - [996.survey](https://github.com/0594mazhiyuan/996.survey) 一份对于 996 现状的调查。
  
   - [support.996.ICU](https://github.com/msworkers/support.996.ICU) 微软与GitHub员工自发组织 实名签名 支持 996.ICU
   
